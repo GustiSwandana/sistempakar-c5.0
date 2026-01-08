@@ -1,0 +1,98 @@
+=== C5.0 RULES SUMMARY ===
+
+
+Call:
+C5.0.default(x = train %>% select(-diagnosis), y = train$diagnosis, trials
+ = 10, rules = TRUE)
+
+
+C5.0 [Release 2.07 GPL Edition]  	Sat Dec 13 18:59:15 2025
+-------------------------------
+
+Class specified by attribute `outcome'
+
+Read 124 cases (28 attributes) from undefined.data
+
+-----  Trial 0:  -----
+
+Rules:
+
+Rule 0/1: (11, lift 10.4)
+	gejala_kolom_mati = YA
+	->  class hub_board  [0.923]
+
+Rule 0/2: (16, lift 7.3)
+	gejala_no_signal = YA
+	->  class kabel_data_signal  [0.944]
+
+Rule 0/3: (10, lift 11.4)
+	kabel_power_longgar = YA
+	->  class kabel_power  [0.917]
+
+Rule 0/4: (11, lift 10.4)
+	gejala_tampilan_acak_mapping = YA
+	->  class mapping_konfigurasi  [0.923]
+
+Rule 0/5: (18, lift 6.5)
+	gejala_dead_pixel_banyak = YA
+	->  class modul_led  [0.950]
+
+Rule 0/6: (12, lift 9.6)
+	gejala_tampilan_acak_mapping = TIDAK
+	setelah_restart_membaik = YA
+	->  class overheat_fan  [0.929]
+
+Rule 0/7: (34, lift 3.5)
+	gejala_sebagian_kabinet_mati = TIDAK
+	gejala_no_signal = TIDAK
+	gejala_kolom_mati = TIDAK
+	gejala_dead_pixel_banyak = TIDAK
+	kabel_power_longgar = TIDAK
+	setelah_restart_membaik = TIDAK
+	->  class power_psu  [0.972]
+
+Rule 0/8: (12, lift 9.6)
+	gejala_sebagian_kabinet_mati = YA
+	->  class receiving_card  [0.929]
+
+Default class: power_psu
+
+*** boosting reduced to 1 trial since last classifier is very accurate
+
+*** boosting abandoned (too few classifiers)
+
+
+Evaluation on training data (124 cases):
+
+	        Rules     
+	  ----------------
+	    No      Errors
+
+	     8    0( 0.0%)   <<
+
+
+	   (a)   (b)   (c)   (d)   (e)   (f)   (g)   (h)    <-classified as
+	  ----  ----  ----  ----  ----  ----  ----  ----
+	    11                                              (a): class hub_board
+	          16                                        (b): class kabel_data_signal
+	                10                                  (c): class kabel_power
+	                      11                            (d): class mapping_konfigurasi
+	                            18                      (e): class modul_led
+	                                  12                (f): class overheat_fan
+	                                        34          (g): class power_psu
+	                                              12    (h): class receiving_card
+
+
+	Attribute usage:
+
+	 41.94%	gejala_dead_pixel_banyak
+	 40.32%	gejala_no_signal
+	 37.10%	gejala_sebagian_kabinet_mati
+	 37.10%	setelah_restart_membaik
+	 36.29%	gejala_kolom_mati
+	 35.48%	kabel_power_longgar
+	 18.55%	gejala_tampilan_acak_mapping
+
+
+Time: 0.0 secs
+

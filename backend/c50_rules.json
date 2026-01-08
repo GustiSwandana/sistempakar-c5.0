@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "source": "See5/C5.0 2.07 GPL Edition 2025-12-13",
+    "default": null,
+    "rules_declared": "NA",
+    "rules_parsed": 8
+  },
+  "rules": [
+    {
+      "id": "C50_R1",
+      "if": {
+        "gejala_kolom_mati": "YA"
+      },
+      "then": {
+        "diagnosis": "hub_board",
+        "cover": 11,
+        "ok": 11,
+        "lift": 10.4056
+      }
+    },
+    {
+      "id": "C50_R2",
+      "if": {
+        "gejala_no_signal": "YA"
+      },
+      "then": {
+        "diagnosis": "kabel_data_signal",
+        "cover": 16,
+        "ok": 16,
+        "lift": 7.3194
+      }
+    },
+    {
+      "id": "C50_R3",
+      "if": {
+        "kabel_power_longgar": "YA"
+      },
+      "then": {
+        "diagnosis": "kabel_power",
+        "cover": 10,
+        "ok": 10,
+        "lift": 11.3667
+      }
+    },
+    {
+      "id": "C50_R4",
+      "if": {
+        "gejala_tampilan_acak_mapping": "YA"
+      },
+      "then": {
+        "diagnosis": "mapping_konfigurasi",
+        "cover": 11,
+        "ok": 11,
+        "lift": 10.4056
+      }
+    },
+    {
+      "id": "C50_R5",
+      "if": {
+        "gejala_dead_pixel_banyak": "YA"
+      },
+      "then": {
+        "diagnosis": "modul_led",
+        "cover": 18,
+        "ok": 18,
+        "lift": 6.5444
+      }
+    },
+    {
+      "id": "C50_R6",
+      "if": {
+        "gejala_tampilan_acak_mapping": "TIDAK",
+        "setelah_restart_membaik": "YA"
+      },
+      "then": {
+        "diagnosis": "overheat_fan",
+        "cover": 12,
+        "ok": 12,
+        "lift": 9.5952
+      }
+    },
+    {
+      "id": "C50_R7",
+      "if": {
+        "gejala_sebagian_kabinet_mati": "TIDAK",
+        "gejala_no_signal": "TIDAK",
+        "gejala_kolom_mati": "TIDAK",
+        "gejala_dead_pixel_banyak": "TIDAK",
+        "kabel_power_longgar": "TIDAK",
+        "setelah_restart_membaik": "TIDAK"
+      },
+      "then": {
+        "diagnosis": "power_psu",
+        "cover": 34,
+        "ok": 34,
+        "lift": 3.5458
+      }
+    },
+    {
+      "id": "C50_R8",
+      "if": {
+        "gejala_sebagian_kabinet_mati": "YA"
+      },
+      "then": {
+        "diagnosis": "receiving_card",
+        "cover": 12,
+        "ok": 12,
+        "lift": 9.5952
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+Confusion Matrix and Statistics
+
+                     Reference
+Prediction            hub_board kabel_data_signal kabel_power
+  hub_board                   3                 0           0
+  kabel_data_signal           0                 3           0
+  kabel_power                 0                 0           3
+  mapping_konfigurasi         0                 0           0
+  modul_led                   0                 0           0
+  overheat_fan                0                 0           0
+  power_psu                   0                 0           0
+  receiving_card              0                 0           0
+                     Reference
+Prediction            mapping_konfigurasi modul_led overheat_fan power_psu
+  hub_board                             0         0            0         0
+  kabel_data_signal                     0         0            0         0
+  kabel_power                           0         0            0         0
+  mapping_konfigurasi                   3         0            0         0
+  modul_led                             0         3            0         0
+  overheat_fan                          0         0            3         0
+  power_psu                             0         0            0         3
+  receiving_card                        0         0            0         0
+                     Reference
+Prediction            receiving_card
+  hub_board                        0
+  kabel_data_signal                0
+  kabel_power                      0
+  mapping_konfigurasi              0
+  modul_led                        0
+  overheat_fan                     0
+  power_psu                        0
+  receiving_card                   3
+
+Overall Statistics
+                                     
+               Accuracy : 1          
+                 95% CI : (0.8575, 1)
+    No Information Rate : 0.125      
+    P-Value [Acc > NIR] : < 2.2e-16  
+                                     
+                  Kappa : 1          
+                                     
+ Mcnemar's Test P-Value : NA         
+
+Statistics by Class:
+
+                     Class: hub_board Class: kabel_data_signal
+Sensitivity                     1.000                    1.000
+Specificity                     1.000                    1.000
+Pos Pred Value                  1.000                    1.000
+Neg Pred Value                  1.000                    1.000
+Prevalence                      0.125                    0.125
+Detection Rate                  0.125                    0.125
+Detection Prevalence            0.125                    0.125
+Balanced Accuracy               1.000                    1.000
+                     Class: kabel_power Class: mapping_konfigurasi
+Sensitivity                       1.000                      1.000
+Specificity                       1.000                      1.000
+Pos Pred Value                    1.000                      1.000
+Neg Pred Value                    1.000                      1.000
+Prevalence                        0.125                      0.125
+Detection Rate                    0.125                      0.125
+Detection Prevalence              0.125                      0.125
+Balanced Accuracy                 1.000                      1.000
+                     Class: modul_led Class: overheat_fan Class: power_psu
+Sensitivity                     1.000               1.000            1.000
+Specificity                     1.000               1.000            1.000
+Pos Pred Value                  1.000               1.000            1.000
+Neg Pred Value                  1.000               1.000            1.000
+Prevalence                      0.125               0.125            0.125
+Detection Rate                  0.125               0.125            0.125
+Detection Prevalence            0.125               0.125            0.125
+Balanced Accuracy               1.000               1.000            1.000
+                     Class: receiving_card
+Sensitivity                          1.000
+Specificity                          1.000
+Pos Pred Value                       1.000
+Neg Pred Value                       1.000
+Prevalence                           0.125
+Detection Rate                       0.125
+Detection Prevalence                 0.125
+Balanced Accuracy                    1.000

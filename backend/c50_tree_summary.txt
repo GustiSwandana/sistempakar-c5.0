@@ -1,0 +1,72 @@
+=== C5.0 TREE SUMMARY ===
+
+
+Call:
+C5.0.default(x = train %>% select(-diagnosis), y = train$diagnosis, trials = 10)
+
+
+C5.0 [Release 2.07 GPL Edition]  	Sat Dec 13 18:59:15 2025
+-------------------------------
+
+Class specified by attribute `outcome'
+
+Read 124 cases (28 attributes) from undefined.data
+
+-----  Trial 0:  -----
+
+Decision tree:
+
+setelah_restart_membaik = YA:
+:...gejala_tampilan_acak_mapping = TIDAK: overheat_fan (12)
+:   gejala_tampilan_acak_mapping = YA: mapping_konfigurasi (11)
+setelah_restart_membaik = TIDAK:
+:...gejala_dead_pixel_banyak = YA: modul_led (18)
+    gejala_dead_pixel_banyak = TIDAK:
+    :...gejala_no_signal = YA: kabel_data_signal (16)
+        gejala_no_signal = TIDAK:
+        :...gejala_sebagian_kabinet_mati = YA: receiving_card (12)
+            gejala_sebagian_kabinet_mati = TIDAK:
+            :...gejala_kolom_mati = YA: hub_board (11)
+                gejala_kolom_mati = TIDAK:
+                :...kabel_power_longgar = TIDAK: power_psu (34)
+                    kabel_power_longgar = YA: kabel_power (10)
+
+*** boosting reduced to 1 trial since last classifier is very accurate
+
+*** boosting abandoned (too few classifiers)
+
+
+Evaluation on training data (124 cases):
+
+	    Decision Tree   
+	  ----------------  
+	  Size      Errors  
+
+	     8    0( 0.0%)   <<
+
+
+	   (a)   (b)   (c)   (d)   (e)   (f)   (g)   (h)    <-classified as
+	  ----  ----  ----  ----  ----  ----  ----  ----
+	    11                                              (a): class hub_board
+	          16                                        (b): class kabel_data_signal
+	                10                                  (c): class kabel_power
+	                      11                            (d): class mapping_konfigurasi
+	                            18                      (e): class modul_led
+	                                  12                (f): class overheat_fan
+	                                        34          (g): class power_psu
+	                                              12    (h): class receiving_card
+
+
+	Attribute usage:
+
+	100.00%	setelah_restart_membaik
+	 81.45%	gejala_dead_pixel_banyak
+	 66.94%	gejala_no_signal
+	 54.03%	gejala_sebagian_kabinet_mati
+	 44.35%	gejala_kolom_mati
+	 35.48%	kabel_power_longgar
+	 18.55%	gejala_tampilan_acak_mapping
+
+
+Time: 0.0 secs
+

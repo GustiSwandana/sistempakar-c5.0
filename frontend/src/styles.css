@@ -1,0 +1,298 @@
+:root {
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    line-height: 1.45;
+    color: #0f172a;
+}
+
+/* BACKGROUND yang nggak putih polos */
+body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+        radial-gradient(900px 600px at 20% 10%, rgba(99, 102, 241, 0.20), transparent 60%),
+        radial-gradient(900px 600px at 80% 20%, rgba(16, 185, 129, 0.16), transparent 55%),
+        radial-gradient(900px 600px at 50% 90%, rgba(236, 72, 153, 0.10), transparent 60%),
+        linear-gradient(180deg, #f8fafc 0%, #eef2ff 55%, #f1f5f9 100%);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 980px;
+    margin: 28px auto;
+    padding: 16px;
+}
+
+.shell {
+    display: grid;
+    gap: 16px;
+}
+
+/* HERO header (atas) */
+.hero {
+    border-radius: 22px;
+    padding: 18px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    background:
+        linear-gradient(135deg, rgba(99, 102, 241, 0.14), rgba(16, 185, 129, 0.10));
+    box-shadow: 0 16px 40px rgba(2, 6, 23, 0.10);
+}
+
+.heroTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.heroTitle {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+}
+
+.heroSub {
+    margin-top: 6px;
+    font-size: 13px;
+    color: rgba(15, 23, 42, 0.75);
+}
+
+/* Card */
+.card {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    border-radius: 18px;
+    padding: 16px;
+    box-shadow: 0 14px 36px rgba(2, 6, 23, 0.08);
+}
+
+.card.flat {
+    box-shadow: none;
+    background: transparent;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.subtitle {
+    margin-top: 6px;
+    font-size: 13px;
+    color: rgba(15, 23, 42, 0.65);
+}
+
+/* Badge */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.75);
+    font-size: 12px;
+    color: rgba(15, 23, 42, 0.80);
+    border: 1px solid rgba(15, 23, 42, 0.10);
+    white-space: nowrap;
+}
+
+/* Layout */
+.grid {
+    display: grid;
+    gap: 12px;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Buttons (lebih menarik) */
+.btn {
+    padding: 10px 14px;
+    border-radius: 14px;
+    border: 1px solid rgba(15, 23, 42, 0.12);
+    background: linear-gradient(135deg, #4f46e5, #06b6d4);
+    color: white;
+    cursor: pointer;
+    font-weight: 800;
+    box-shadow: 0 10px 22px rgba(79, 70, 229, 0.20);
+}
+
+.btn.secondary {
+    background: rgba(255, 255, 255, 0.80);
+    color: #0f172a;
+    box-shadow: none;
+}
+
+.btn:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+/* Question box */
+.qbox {
+    border: 1px solid rgba(15, 23, 42, 0.10);
+    background: rgba(255, 255, 255, 0.70);
+    border-radius: 16px;
+    padding: 14px;
+}
+
+.qlabel {
+    font-size: 12px;
+    color: rgba(15, 23, 42, 0.65);
+    margin-bottom: 6px;
+}
+
+.qtext {
+    font-size: 16px;
+    font-weight: 900;
+}
+
+/* Progress */
+.progressWrap {
+    margin-top: 10px;
+}
+
+.progress {
+    height: 10px;
+    background: rgba(15, 23, 42, 0.08);
+    border-radius: 999px;
+    overflow: hidden;
+    border: 1px solid rgba(15, 23, 42, 0.10);
+}
+
+.progress>div {
+    height: 100%;
+    background: linear-gradient(135deg, #4f46e5, #06b6d4);
+}
+
+.small {
+    font-size: 13px;
+    color: rgba(15, 23, 42, 0.65);
+}
+
+.hr {
+    border: none;
+    border-top: 1px solid rgba(15, 23, 42, 0.10);
+    margin: 12px 0;
+}
+
+.list {
+    margin: 8px 0 0;
+    padding-left: 18px;
+}
+
+/* 2 kolom */
+.twoCol {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: 1.2fr 0.8fr;
+}
+
+@media (max-width: 900px) {
+    .twoCol {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Summary */
+.summary {
+    max-height: 520px;
+    overflow: auto;
+    padding-right: 6px;
+}
+
+.summaryItem {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 8px 0;
+    border-bottom: 1px dashed rgba(15, 23, 42, 0.15);
+}
+
+.summaryItem:last-child {
+    border-bottom: none;
+}
+
+/* Chips */
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.chip {
+    padding: 5px 10px;
+    border: 1px solid rgba(15, 23, 42, 0.12);
+    background: rgba(255, 255, 255, 0.70);
+    border-radius: 999px;
+    font-size: 12px;
+    color: rgba(15, 23, 42, 0.82);
+}
+
+/* Result */
+.rankTitle {
+    font-weight: 950;
+    font-size: 16px;
+    margin: 0;
+}
+
+.confRow {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 16px;
+    border-radius: 18px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 12px 30px rgba(2, 6, 23, 0.08);
+}
+
+.brand {
+    font-weight: 950;
+    font-size: 16px;
+    letter-spacing: -0.01em;
+}
+
+.brandSub {
+    margin-top: 2px;
+    font-size: 12px;
+    color: rgba(15, 23, 42, 0.65);
+}
+
+.codeblock {
+    background: #0b1020;
+    color: #e5e7eb;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    overflow: auto;
+    line-height: 1.4;
+}
