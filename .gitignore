@@ -1,0 +1,28 @@
+# Env / secret
+.env
+.env.*
+
+# Dependencies
+backend/vendor/
+frontend/node_modules/
+**/node_modules/
+
+# Build output
+frontend/dist/
+frontend/build/
+backend/public/build/
+**/dist/
+**/build/
+
+# Logs & cache
+**/*.log
+backend/storage/logs/
+backend/storage/framework/cache/
+backend/storage/framework/sessions/
+backend/storage/framework/views/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
